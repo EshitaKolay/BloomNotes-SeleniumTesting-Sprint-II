@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      
+     <class name="com.bloomnotes.CreateNotesTest"/>
+     <class name="com.bloomnotes.SearchNotesTest"/>
+     <class name="com.bloomnotes.DeleteNoteTest"/>
+     <class name="com.bloomnotes.EditNotesTest"/>
+         
+
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
